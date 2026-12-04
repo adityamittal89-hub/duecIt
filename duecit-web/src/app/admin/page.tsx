@@ -13,7 +13,9 @@ import {
   api, AdminStats, ActiveMatch, InputVar, ParamType, PARAM_TYPES, ProblemImportResult, AdminUserRow, UsageStats, DailyCount,
 } from '@/lib/api';
 import { FullPageSpinner } from '@/components/ui/Spinner';
-
+// Import React hooks, Next.js router, and Framer Motion for state management, navigation, animations, and transitions.//
+// Import Lucide React icons used for dashboard navigation, actions, status indicators, search, and UI controls.//
+// Import authentication context, API functions, TypeScript interfaces, parameter types, statistics models, and the full-page loading spinner.//
 /*  Types  */
 interface TestCase {
   id: string; input: string; expectedOutput: string;
