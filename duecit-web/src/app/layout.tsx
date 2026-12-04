@@ -1,4 +1,4 @@
-// import type { Metadata } from 'next';
+
 import { JetBrains_Mono, Space_Grotesk } from 'next/font/google';
 import { AuthProvider } from '@/lib/auth-context';
 import { ThemeProvider, themeInitScript } from '@/lib/theme';
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} ${typeof window !== 'undefined' ? (window.document.documentElement.classList.contains('dark') ? 'dark' : '') : ''}`} data-theme={typeof window !== 'undefined' ? window.document.documentElement.dataset.theme : ''} suppressHydrationWarning>
+     <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
