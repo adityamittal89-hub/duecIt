@@ -134,6 +134,7 @@ export function FormError({ message }: { message?: string }) {
   if (!message) return null;
   return (
     <p
+    role="alert"
       className="animate-fade-in mb-4 rounded-lg border px-3 py-2 text-[13px]"
       style={{
         borderColor: 'color-mix(in srgb, var(--danger) 40%, transparent)',
@@ -150,6 +151,8 @@ export function FormSuccess({ message }: { message?: string }) {
   if (!message) return null;
   return (
     <p
+    role ="status"
+    aria-live="polite"
       className="animate-fade-in mb-4 rounded-lg border px-3 py-2 text-[13px]"
       style={{
         borderColor: 'color-mix(in srgb, var(--success) 40%, transparent)',
